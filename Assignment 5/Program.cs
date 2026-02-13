@@ -30,9 +30,7 @@ namespace Assignment_5
             //}
             #endregion
 
-            #region P02 Arrays
 
-            #endregion
 
         }
     }
