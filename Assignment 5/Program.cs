@@ -31,6 +31,7 @@ namespace Assignment_5
             #endregion
 
             #region P02 Arrays
+            #region Q1
             //Console.WriteLine("Enter the number of elements in the array:");
             //int Number;
             //int.TryParse(Console.ReadLine(), out Number);
@@ -44,7 +45,7 @@ namespace Assignment_5
             //    Console.Write($" Enter Element [{i}] : ");
             //    int.TryParse(Console.ReadLine(), out int num);
             //    Numbers[i] = num;
-               
+
             //}
             //Console.Clear();
             //Console.Write("Array : [");
@@ -81,8 +82,34 @@ namespace Assignment_5
             //for (int i = Numbers.Length - 1 ; i >= 0; i--)
             //{
             //    Console.Write($" {Numbers[i]}, ");
-            //}
+            //} 
             #endregion
+
+            #region Q2
+            //int[,] studentMarks = {{ 70, 60, 80, 90 } ,{95,85,80,55 } , {99,88,75,89} };
+            //float avg = 0;
+            //int totalDegree = 0;
+            //for (int row = 0; row < studentMarks.GetLength(0); row++)
+            //{
+            //        int sum = 0;
+            //    Console.WriteLine($"Student{row + 1} ");
+            //    for (int column = 0; column < studentMarks.GetLength(1); column++)
+            //    {
+            //        Console.Write($"Subject {column + 1} : {studentMarks[row , column]} ");
+            //        Console.WriteLine();
+            //        sum += studentMarks[row, column];
+            //        //Console.WriteLine(sum);
+            //    }
+            //        totalDegree += sum;
+            //    avg = (float)sum / studentMarks.GetLength(1);
+            //    Console.WriteLine($"Avg Marks of Students  = {avg}");
+            //    Console.WriteLine();
+            //}
+            //Console.WriteLine($"Total Class Degree =  {totalDegree}");
+            #endregion
+            #endregion
+
+
 
         }
     }
