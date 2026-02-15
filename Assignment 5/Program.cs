@@ -109,8 +109,34 @@ namespace Assignment_5
             #endregion
             #endregion
 
-
-
+            #region P03
+            //Console.WriteLine("Enter First Number");
+            //int Number1 = int.Parse(Console.ReadLine());
+            //Console.WriteLine("Enter Second Number");
+            //int Number2 = int.Parse(Console.ReadLine());
+            //BasicCalculator(Number1 , Number2, out int Add, out int Subtract, out int Multiply, out float Divide);
+            //Console.WriteLine($"Add Number = {Add}");
+            //Console.WriteLine($"Subtract Number = {Subtract}");
+            //Console.WriteLine($"Multiply Number = {Multiply}");
+            //Console.WriteLine($"Divide Number = {Divide}");
+            #endregion
         }
+        #region P03
+
+        //static void BasicCalculator(int Number1 ,int Number2 , out int Add, out int Subtract, out int Multiply, out float Divide)
+        //{
+        //    Add = Number1 + Number2;
+        //    Subtract = Number1 - Number2;
+        //    Multiply = Number1 * Number2;
+        //    if (Number2 != 0)
+        //    {
+        //        Divide = (float)Number1 / Number2;
+        //    }
+        //    else
+        //    {
+        //        Divide = 0;
+        //    }
+        //}
+        #endregion
     }
 }
