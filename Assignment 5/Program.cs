@@ -110,33 +110,53 @@ namespace Assignment_5
             #endregion
 
             #region P03
-            Console.WriteLine("Enter First Number");
-            int Number1 = int.Parse(Console.ReadLine());
-            Console.WriteLine("Enter Second Number");
-            int Number2 = int.Parse(Console.ReadLine());
-            BasicCalculator(Number1, Number2, out int Add, out int Subtract, out int Multiply, out float Divide);
-            Console.WriteLine($"Add Number = {Add}");
-            Console.WriteLine($"Subtract Number = {Subtract}");
-            Console.WriteLine($"Multiply Number = {Multiply}");
-            Console.WriteLine($"Divide Number = {Divide}";
+            #region Q1
+            //Console.WriteLine("Enter First Number");
+            //int Number1 = int.Parse(Console.ReadLine());
+            //Console.WriteLine("Enter Second Number");
+            //int Number2 = int.Parse(Console.ReadLine());
+            //BasicCalculator(Number1, Number2, out int Add, out int Subtract, out int Multiply, out float Divide);
+            //Console.WriteLine($"Add Number = {Add}");
+            //Console.WriteLine($"Subtract Number = {Subtract}");
+            //Console.WriteLine($"Multiply Number = {Multiply}");
+            //Console.WriteLine($"Divide Number = {Divide}"; 
+            #endregion
+            #region Q2
+            //Console.WriteLine("Enter Circle Radius");
+            //double radius = double.Parse(Console.ReadLine());
+            //CalculateCircle(radius, out double area, out double circumference);
+            #endregion
             #endregion
         }
         #region P03
 
-        static void BasicCalculator(int Number1, int Number2, out int Add, out int Subtract, out int Multiply, out float Divide)
-        {
-            Add = Number1 + Number2;
-            Subtract = Number1 - Number2;
-            Multiply = Number1 * Number2;
-            if (Number2 != 0)
-            {
-                Divide = (float)Number1 / Number2;
-            }
-            else
-            {
-                Divide = 0;
-            }
-        }
+        #region Q1
+        //static void BasicCalculator(int Number1, int Number2, out int Add, out int Subtract, out int Multiply, out float Divide)
+        //{
+        //    Add = Number1 + Number2;
+        //    Subtract = Number1 - Number2;
+        //    Multiply = Number1 * Number2;
+        //    if (Number2 != 0)
+        //    {
+        //        Divide = (float)Number1 / Number2;
+        //    }
+        //    else
+        //    {
+        //        Divide = 0;
+        //    }
+        //} 
+        #endregion
+        #region Q2
+        //static void CalculateCircle(double radius , out double area, out double circumference) 
+        //{
+        
+        //    area = Math.PI * radius * radius;
+        //    Console.WriteLine($"Area = {area}");
+        //    circumference = 2 * Math.PI * radius;
+        //    Console.WriteLine($"circumference = {circumference}");
+
+        //}
+        #endregion
         #endregion
     }
 }
