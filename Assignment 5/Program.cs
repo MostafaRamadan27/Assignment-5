@@ -127,6 +127,27 @@ namespace Assignment_5
             //CalculateCircle(radius, out double area, out double circumference);
             #endregion
             #endregion
+
+            #region Console Application project
+            int[] Scores = new int[5];
+            int sum = 0;
+            for (int i = 0; i < Scores.Length; i++)
+            {
+                Console.Write($"Enter Score For Student {i + 1} : ");
+                Scores[i]= int.Parse(Console.ReadLine());
+              
+            }
+            foreach (var item in Scores)
+            {
+                CalculateGrade(item, out Grade StudentGrade);
+                Console.WriteLine($"Student {item} Grade -> {StudentGrade}");
+               
+
+            }
+            Console.WriteLine();
+            MaxMin(Scores[0], Scores[0], Scores , Scores[0]);
+            Console.WriteLine();
+            #endregion
         }
         #region P03
 
@@ -149,7 +170,7 @@ namespace Assignment_5
         #region Q2
         //static void CalculateCircle(double radius , out double area, out double circumference) 
         //{
-        
+
         //    area = Math.PI * radius * radius;
         //    Console.WriteLine($"Area = {area}");
         //    circumference = 2 * Math.PI * radius;
@@ -157,6 +178,69 @@ namespace Assignment_5
 
         //}
         #endregion
+        #endregion
+        #region Console Application project
+
+        static void CalculateGrade(int Score , out Grade StudentGrade)
+        {
+            StudentGrade = new Grade();
+            if (Score >= 90 && Score <= 100)
+            {
+                StudentGrade = Grade.A;
+                //Console.WriteLine($"StudentGrade > {StudentGrade}");
+            }
+            else if (Score >= 80 && Score < 90)
+            {
+                StudentGrade = Grade.B;
+                //Console.WriteLine($"StudentGrade > {StudentGrade}");
+
+            }
+            else if (Score >= 70 && Score < 80)
+            {
+                StudentGrade = Grade.C;
+                //Console.WriteLine($"StudentGrade > {StudentGrade}");
+
+            }
+            else if (Score >= 60 && Score < 70)
+            {
+                StudentGrade = Grade.D;
+                //Console.WriteLine($"StudentGrade > {StudentGrade}");
+
+            }
+            else if (Score >= 0 && Score < 60)
+            {
+                StudentGrade = Grade.F;
+                //Console.WriteLine($"StudentGrade > {StudentGrade}");
+
+            }
+            else {
+                Console.WriteLine("Invalid Score");
+            }
+
+
+        }
+
+        static void MaxMin(int MaxScore , int MinScore , int[] scores  , int sum) 
+        {
+             float AvgScore = 0;
+            for (int i = 1; i < scores.Length; i++)
+            {
+                if (MaxScore > scores[i])
+                {
+                    MaxScore = scores[i];
+                }
+                else if (MinScore < scores[i])
+                {
+                    MinScore = scores[i];
+                }
+                sum += scores[i];
+            }
+            Console.WriteLine($"HighestScore = {MaxScore}");
+            Console.WriteLine($"LowestScore = {MinScore}");
+            Console.WriteLine($"AvgScore = {AvgScore = (float)sum / scores.Length}");
+        }
+        
+
         #endregion
     }
 }
