@@ -129,24 +129,24 @@ namespace Assignment_5
             #endregion
 
             #region Console Application project
-            int[] Scores = new int[5];
-            int sum = 0;
-            for (int i = 0; i < Scores.Length; i++)
-            {
-                Console.Write($"Enter Score For Student {i + 1} : ");
-                Scores[i]= int.Parse(Console.ReadLine());
-              
-            }
-            foreach (var item in Scores)
-            {
-                CalculateGrade(item, out Grade StudentGrade);
-                Console.WriteLine($"Student {item} Grade -> {StudentGrade}");
-               
+            //int[] Scores = new int[5];
+            //int sum = 0;
+            //for (int i = 0; i < Scores.Length; i++)
+            //{
+            //    Console.Write($"Enter Score For Student {i + 1} : ");
+            //    Scores[i] = int.Parse(Console.ReadLine());
 
-            }
-            Console.WriteLine();
-            MaxMin(Scores[0], Scores[0], Scores , Scores[0]);
-            Console.WriteLine();
+            //}
+            //foreach (var item in Scores)
+            //{
+            //    CalculateGrade(item, out Grade StudentGrade);
+            //    Console.WriteLine($"Student {item} Grade -> {StudentGrade}");
+
+
+            //}
+            //Console.WriteLine();
+            //MaxMin(Scores[0], Scores[0], Scores, Scores[0]);
+            //Console.WriteLine();
             #endregion
         }
         #region P03
@@ -220,25 +220,25 @@ namespace Assignment_5
 
         }
 
-        static void MaxMin(int MaxScore , int MinScore , int[] scores  , int sum) 
-        {
-             float AvgScore = 0;
-            for (int i = 1; i < scores.Length; i++)
-            {
-                if (MaxScore > scores[i])
-                {
-                    MaxScore = scores[i];
-                }
-                else if (MinScore < scores[i])
-                {
-                    MinScore = scores[i];
-                }
-                sum += scores[i];
-            }
-            Console.WriteLine($"HighestScore = {MaxScore}");
-            Console.WriteLine($"LowestScore = {MinScore}");
-            Console.WriteLine($"AvgScore = {AvgScore = (float)sum / scores.Length}");
-        }
+        //static void MaxMin(int MaxScore , int MinScore , int[] scores  , int sum) 
+        //{
+        //     float AvgScore = 0;
+        //    for (int i = 1; i < scores.Length; i++)
+        //    {
+        //        if (MaxScore > scores[i])
+        //        {
+        //            MaxScore = scores[i];
+        //        }
+        //        else if (MinScore < scores[i])
+        //        {
+        //            MinScore = scores[i];
+        //        }
+        //        sum += scores[i];
+        //    }
+        //    Console.WriteLine($"HighestScore = {MaxScore}");
+        //    Console.WriteLine($"LowestScore = {MinScore}");
+        //    Console.WriteLine($"AvgScore = {AvgScore = (float)sum / scores.Length}");
+        //}
         
 
         #endregion
